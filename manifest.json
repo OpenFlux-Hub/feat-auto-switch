@@ -1,0 +1,38 @@
+{
+  "id": "feat-auto-switch",
+  "type": "feature",
+  "name": "跟随软件自动切板载",
+  "version": "1.0.0",
+  "sdkApiVersion": 1,
+  "minHubVersion": "1.3.0",
+  "entry": "./src/index.js",
+  "requires": [
+    "cap:profile.slot@1"
+  ],
+  "contributes": {
+    "slots": [
+      {
+        "slot": "device.topbar.badge",
+        "id": "auto-switch-badge",
+        "label": "自动切板载",
+        "icon": "Layers",
+        "order": 20
+      },
+      {
+        "slot": "global.tool",
+        "id": "auto-switch-topbar",
+        "label": "自动切板载",
+        "icon": "AppWindow",
+        "order": 10
+      }
+    ]
+  },
+  "permissions": [
+    "storage",
+    "notify",
+    "windowWatcher"
+  ],
+  "author": "OpenFlux Hub Community",
+  "license": "MIT",
+  "description": "OpenFlux SDK v1 cross-brand feature extension for automatic onboard profile switching via cap:profile.slot@1."
+}
